@@ -1,0 +1,14 @@
+C:\Users\Pietro\Documents\Projetos\C, C#, C++\C#\Sistema de cadastro de funcionarios\bin\Debug\net9.0\Sistema de cadastro de funcionarios.exe
+C:\Users\Pietro\Documents\Projetos\C, C#, C++\C#\Sistema de cadastro de funcionarios\bin\Debug\net9.0\Sistema de cadastro de funcionarios.deps.json
+C:\Users\Pietro\Documents\Projetos\C, C#, C++\C#\Sistema de cadastro de funcionarios\bin\Debug\net9.0\Sistema de cadastro de funcionarios.runtimeconfig.json
+C:\Users\Pietro\Documents\Projetos\C, C#, C++\C#\Sistema de cadastro de funcionarios\bin\Debug\net9.0\Sistema de cadastro de funcionarios.dll
+C:\Users\Pietro\Documents\Projetos\C, C#, C++\C#\Sistema de cadastro de funcionarios\bin\Debug\net9.0\Sistema de cadastro de funcionarios.pdb
+C:\Users\Pietro\Documents\Projetos\C, C#, C++\C#\Sistema de cadastro de funcionarios\obj\Debug\net9.0\Sistema de cadastro de funcionarios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pietro\Documents\Projetos\C, C#, C++\C#\Sistema de cadastro de funcionarios\obj\Debug\net9.0\Sistema de cadastro de funcionarios.AssemblyInfoInputs.cache
+C:\Users\Pietro\Documents\Projetos\C, C#, C++\C#\Sistema de cadastro de funcionarios\obj\Debug\net9.0\Sistema de cadastro de funcionarios.AssemblyInfo.cs
+C:\Users\Pietro\Documents\Projetos\C, C#, C++\C#\Sistema de cadastro de funcionarios\obj\Debug\net9.0\Sistema de cadastro de funcionarios.csproj.CoreCompileInputs.cache
+C:\Users\Pietro\Documents\Projetos\C, C#, C++\C#\Sistema de cadastro de funcionarios\obj\Debug\net9.0\Sistema de cadastro de funcionarios.dll
+C:\Users\Pietro\Documents\Projetos\C, C#, C++\C#\Sistema de cadastro de funcionarios\obj\Debug\net9.0\refint\Sistema de cadastro de funcionarios.dll
+C:\Users\Pietro\Documents\Projetos\C, C#, C++\C#\Sistema de cadastro de funcionarios\obj\Debug\net9.0\Sistema de cadastro de funcionarios.pdb
+C:\Users\Pietro\Documents\Projetos\C, C#, C++\C#\Sistema de cadastro de funcionarios\obj\Debug\net9.0\Sistema de cadastro de funcionarios.genruntimeconfig.cache
+C:\Users\Pietro\Documents\Projetos\C, C#, C++\C#\Sistema de cadastro de funcionarios\obj\Debug\net9.0\ref\Sistema de cadastro de funcionarios.dll
